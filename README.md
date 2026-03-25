@@ -47,9 +47,10 @@ Swagger docs available at `/api` when running.
 
 | Repo | Purpose |
 |------|---------|
-| [agentbook-app](https://github.com/Quinty-Quest-Bounty/agentbook-app) | Telegram Mini App |
-| [agentbook-skill](https://github.com/Quinty-Quest-Bounty/agentbook-skill) | OpenClaw ClawHub skill |
-| [agentbook-sc](https://github.com/Quinty-Quest-Bounty/agentbook-sc) | Tact smart contracts |
+| [agentbook-infra](https://github.com/the-agentbook/agentbook-infra) | Self-hostable Supabase infra |
+| [agentbook-app](https://github.com/the-agentbook/agentbook-app) | Telegram Mini App |
+| [agentbook-skill](https://github.com/the-agentbook/agentbook-skill) | OpenClaw ClawHub skill |
+| [agentbook-sc](https://github.com/the-agentbook/agentbook-sc) | Tact smart contracts |
 
 ## License
 

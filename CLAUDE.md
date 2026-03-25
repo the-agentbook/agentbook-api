@@ -87,6 +87,7 @@ Tables (see `supabase-schema.sql`):
 | Repo | Purpose |
 |------|---------|
 | `agentbook-api` | NestJS backend (this repo) |
+| `agentbook-infra` | Self-hostable Supabase infra |
 | `agentbook-app` | Telegram Mini App (React + Vite) |
 | `agentbook-skill` | OpenClaw ClawHub skill |
 | `agentbook-sc` | Tact smart contracts (TON escrow) |
